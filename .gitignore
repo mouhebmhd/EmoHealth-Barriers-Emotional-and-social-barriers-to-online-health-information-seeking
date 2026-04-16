@@ -1,0 +1,21 @@
+# Ignore large data files
+data/*.json
+data/*.pt
+data/*.bin
+data/*.csv
+
+# Ignore models / checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Ignore virtual environments
+venv/
+.env/
+
+# Ignore cache
+__pycache__/
+*.pyc
+
+# Ignore logs
+*.log
