@@ -50,3 +50,8 @@ MIT (for code). Data under original terms.
 ## Citation
 
 If you use this code or approach, please cite: (to be added)
+
+## Running the project 
+1- In terminal , run pip install pandas pyarrow   
+2-In terminal  , run python process_goemotions.py
+3-In terminal  , run python preprocess_goemotions.py
